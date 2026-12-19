@@ -1,0 +1,16 @@
+{
+  "config": {
+    "command": "mcp-seatbelt-server",
+    "notes": "Install first with: pip install mcp-seatbelt (Python package by Decoded Space). Then run the mcp-seatbelt-server console script as a stdio MCP server. Deterministic per-call and per-window bounds for MCP tool execution; holds with NEEDS_MORE_INFORMATION instead of guessing. Proof and docs: https://decodedspace.io",
+    "serverKey": "mcp-seatbelt",
+    "type": "stdio"
+  },
+  "date": "2026-12-19",
+  "metadata": {
+    "description": "Deterministic guardrails for AI agents and MCP tool execution — per-call and per-window bounds, chronology receipts, verified history. Holds with NEEDS_MORE_INFORMATION, never guesses. Decoded Space (Python).",
+    "name": "mcp-seatbelt (Decoded Space, Python)"
+  },
+  "selfPublished": true,
+  "serverId": "io.github.richard420yo/mcp-seatbelt",
+  "version": "0.3.6"
+}
